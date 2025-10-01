@@ -19,7 +19,7 @@
 - [x] Create Main.java (application entry point)
 
 ## Testing and Deployment
-- [ ] Execute SQL script to create database
-- [ ] Compile Java files
-- [ ] Run the application
-- [ ] Test all CRUD operations
+- [x] Execute SQL script to create database
+- [x] Compile Java files
+- [x] Run the application
+- [x] Test all CRUD operations
